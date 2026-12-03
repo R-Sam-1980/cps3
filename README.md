@@ -6,12 +6,12 @@
 
 序号 | ROM 文件 | CRC32 | 英文名 | 中文名
 --- | --- | --- | --- | ---
-1 | jojo.zip | 09565881 | JoJo's Venture | JOJO的奇妙冒险1
-2 | jojoba.zip | 03A8E3D2 | JoJo's Bizarre Adventure - Heritage for the Future | JOJO的奇妙冒险2 未来遗产
+1 | jojo.zip | 09565881 | JoJo's Venture | JOJO的奇妙冒险
+2 | jojoba.zip | 03A8E3D2 | JoJo's Bizarre Adventure - Heritage for the Future | JOJO的奇妙冒险 未来遗产
 3 | redearth.zip | F357FAC2 | Red Earth | 赤色大地
-4 | sfiii.zip | 1F8CC35D | Street Fighter III - New Generation | 街头霸王3.1 新纪元
-5 | sfiii2.zip | EF7FA548 | Street Fighter III 2nd Impact - Giant Attack | 街头霸王3.2 巨型打击
-6 | sfiii3.zip | 36056B5E | Street Fighter III 3rd Strike - Fight for the Future | 街头霸王3.3 未来战斗
+4 | sfiii.zip | 1F8CC35D | Street Fighter III - New Generation | 街头霸王3 新纪元
+5 | sfiii2.zip | EF7FA548 | Street Fighter III 2nd Impact - Giant Attack | 街头霸王3 二度冲击 - 巨型打击
+6 | sfiii3.zip | 36056B5E | Street Fighter III 3rd Strike - Fight for the Future | 街头霸王3 三度冲击 - 未来战斗
 
 Wii 端最新版的 RetroArch 存在较明显的兼容性和稳定性问题，不过在加载以上 ROM 文件时，如果使用最新（1.22.2）版 RetroArch 里的核心文件（fbalpha2012_cps3_libretro_wii.dol），游戏流畅度会有明显改善。
 
