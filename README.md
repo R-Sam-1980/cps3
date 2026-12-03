@@ -9,7 +9,7 @@
 1 | jojo.zip | 7B74BE6D | J - JOJO的奇妙冒险[1]
 2 | jojoba.zip | 9A06A533 | J - JOJO的奇妙冒险[2] 未来遗产
 3 | redearth.zip | F357FAC2 | C - 赤色大地
-4 | sfiii.zip | 809A9658 | J - 街头霸王3[.1] 新纪元
-5 | sfiii2.zip | EF7FA548 | J - 街头霸王3[.2] 二度冲击 - 巨型打击
-6 | sfiii3.zip | 36056B5E | J - 街头霸王3[.3] 三度冲击 - 未来战斗
-7 | sfiii3ws.zip | CF8E6FA9 | J - 街头霸王3[.3] 三度冲击 - 未来战斗(宽屏版)
+4 | sfiii.zip | 809A9658 | J - 街头霸王3 新纪元
+5 | sfiii2.zip | EF7FA548 | J - 街头霸王3 二度冲击 - 巨型打击
+6 | sfiii3.zip | 36056B5E | J - 街头霸王3 三度冲击 - 未来战斗
+7 | sfiii3ws.zip | CF8E6FA9 | J - 街头霸王3 三度冲击 - 未来战斗(宽屏版)
