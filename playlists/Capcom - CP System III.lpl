@@ -18,7 +18,7 @@
     },
     {
       "path": "~/Library/Caches/RetroArch/roms/fbn/cps3/sfiii.zip",
-      "label": "J - 街头霸王3[.1] 新纪元",
+      "label": "J - 街头霸王3 新纪元",
       "core_path": "DETECT",
       "core_name": "DETECT",
       "crc32": "809A9658|crc",
@@ -26,7 +26,7 @@
     },
     {
       "path": "~/Library/Caches/RetroArch/roms/fbn/cps3/sfiii2.zip",
-      "label": "J - 街头霸王3[.2] 二度冲击 - 巨型打击",
+      "label": "J - 街头霸王3 二度冲击 - 巨型打击",
       "core_path": "DETECT",
       "core_name": "DETECT",
       "crc32": "EF7FA548|crc",
@@ -34,7 +34,7 @@
     },
     {
       "path": "~/Library/Caches/RetroArch/roms/fbn/cps3/sfiii3.zip",
-      "label": "J - 街头霸王3[.3] 三度冲击 - 未来战斗",
+      "label": "J - 街头霸王3 三度冲击 - 未来战斗",
       "core_path": "DETECT",
       "core_name": "DETECT",
       "crc32": "36056B5E|crc",
@@ -42,7 +42,7 @@
     },
     {
       "path": "~/Library/Caches/RetroArch/roms/fbn/cps3/sfiii3ws.zip",
-      "label": "J - 街头霸王3[.3] 三度冲击 - 未来战斗(宽屏版)",
+      "label": "J - 街头霸王3 三度冲击 - 未来战斗(宽屏版)",
       "core_path": "DETECT",
       "core_name": "DETECT",
       "crc32": "CF8E6FA9|crc",
