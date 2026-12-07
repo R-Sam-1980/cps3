@@ -2,7 +2,7 @@
 <app version="1">
   <name>Street Fighter 3.3</name>
   <author>Libretro &amp; R-Sam</author>
-  <version>1.22.2.sd</version>
+  <version>1.22.2-SD</version>
   <release_date>20251120</release_date>
   <short_description>Capcom Play System III Emulator</short_description>
   <long_description>Street Fighter III 3rd Strike - Fight for the Future
