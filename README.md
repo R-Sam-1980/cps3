@@ -1,4 +1,4 @@
-# PS3 端 RetroArch 使用的 CPS3 街机游戏列表资源
+# PS3 端 RetroArch 使用的 CPS-3 街机游戏列表资源
 
 
 ## 分支：ra-playlist-ps3
