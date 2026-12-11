@@ -4,14 +4,14 @@
 
 下面表格里的 ROM 文件，是按照 1G1R 的策略筛选整理的，请使用 **Arcade (FB Alpha 2012 CPS-3)** 核心加载这些游戏：
 
-序号 | ROM 文件 | CRC32 | 英文名 | 中文名
---- | --- | --- | --- | ---
-1 | jojo.zip | 09565881 | JoJo's Venture | JOJO的奇妙冒险
-2 | jojoba.zip | 03A8E3D2 | JoJo's Bizarre Adventure - Heritage for the Future | JOJO的奇妙冒险 未来遗产
-3 | redearth.zip | F357FAC2 | Red Earth | 赤色大地
-4 | sfiii.zip | 1F8CC35D | Street Fighter III - New Generation | 街头霸王3 新纪元
-5 | sfiii2.zip | EF7FA548 | Street Fighter III 2nd Impact - Giant Attack | 街头霸王3 二度冲击 - 巨型打击
-6 | sfiii3.zip | 36056B5E | Street Fighter III 3rd Strike - Fight for the Future | 街头霸王3 三度冲击 - 未来战斗
+|序号|ROM 文件|CRC32|英文名|中文名|
+|-|-|-|-|-|
+|1|jojo.zip|09565881|JoJo's Venture|JOJO的奇妙冒险|
+|2|jojoba.zip|03A8E3D2|JoJo's Bizarre Adventure - Heritage for the Future|JOJO的奇妙冒险 未来遗产|
+|3|redearth.zip|F357FAC2|Red Earth|赤色大地|
+|4|sfiii.zip|1F8CC35D|Street Fighter III - New Generation|街头霸王3 新纪元|
+|5|sfiii2.zip|EF7FA548|Street Fighter III 2nd Impact - Giant Attack|街头霸王3 二度冲击 - 巨型打击|
+|6|sfiii3.zip|36056B5E|Street Fighter III 3rd Strike - Fight for the Future|街头霸王3 三度冲击 - 未来战斗|
 
 虽然 Wii 端最新版的 RetroArch 存在较明显的兼容性和稳定性问题，但是对比测试表明，如果选择 1.22.2 版本的核心文件 fbalpha2012_cps3_libretro_wii.dol 来加载以上的 ROM 文件，游戏流畅度会有明显改善。
 
